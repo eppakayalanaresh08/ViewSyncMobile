@@ -118,6 +118,7 @@ function RootLayoutNav() {
           {/* Show only auth screens when not logged in */}
           <Stack.Screen name="index" options={{ headerShown: false }} />
           <Stack.Screen name="login" options={{ headerShown: false }} />
+          <Stack.Screen name="register" options={{ headerShown: false }} />
           <Stack.Screen name="VerificationScreen" options={{ headerShown: false }} />
           {/* Add other auth screens here */}
         </Stack>
